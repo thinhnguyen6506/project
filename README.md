@@ -1,3 +1,9 @@
+<img width="1327" height="742" alt="image" src="https://github.com/user-attachments/assets/1f9739a1-7976-49a2-9a15-d22ccee698e7" />
+<img width="1200" height="672" alt="image" src="https://github.com/user-attachments/assets/c071996f-a585-4cb5-a866-08c3f9dcd2c4" />
+<img width="1201" height="675" alt="image" src="https://github.com/user-attachments/assets/451d1eca-e156-4406-96e0-f5af894bcbfa" />
+<img width="1281" height="717" alt="image" src="https://github.com/user-attachments/assets/e6cd6c85-5d22-4281-9a5d-e9f8193d5b09" />
+
+
 # Sales Performance Dashboard (2016-2018) | Power BI
 
 An interactive Power BI dashboard analyzing three years of sales data across 14 countries. Built as the capstone project of the **Business Intelligence Essentials** course (Starttrain).
