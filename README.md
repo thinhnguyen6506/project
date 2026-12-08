@@ -6,7 +6,7 @@
 
 # Sales Performance Dashboard (2016-2018) | Power BI
 
-An interactive Power BI dashboard analyzing three years of sales data across 14 countries. Built as the capstone project of the **Business Intelligence Essentials** course (Starttrain).
+An interactive Power BI IBCS style dashboard analyzing three years of sales data across 14 countries. Built as the capstone project of the **Business Intelligence Essentials** course (Starttrain).
 
 **Tools:** Power BI, DAX, Power Query, Data Modeling
 
