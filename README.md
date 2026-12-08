@@ -1,3 +1,6 @@
+<img width="987" height="572" alt="image" src="https://github.com/user-attachments/assets/fd00bfca-c4e8-49ad-b06b-dc3a566c13fb" />
+
+
 # HR Labor Cost Dashboard (2016-2018) | Excel
 
 An interactive Excel dashboard analyzing labor cost, headcount, and pay structure across 10 departments and 4 regions. Built as part of the **Excel for Business Analytics** program (Starttrain).
